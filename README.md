@@ -1,3 +1,12 @@
+> **DEPRECATED.** Do not use this repository as an org bootstrap template.
+>
+> **SSOT replacement:** [Quantum-L9/l9-repo-template](https://github.com/Quantum-L9/l9-repo-template)
+> (`make rename` → `make verify` → `make sync-ci`).
+>
+> This golden-repo retains kitchen-sink FastAPI/engine layout, Poetry, and parallel CI
+> that is not the Quantum-L9 org pack. New repos must **Use Template** from
+> `l9-repo-template`.
+
 # 🏆 Golden Repo — L9 Microservice Template
 
 > The reference implementation for all L9 constellation services.
